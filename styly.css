@@ -1,0 +1,110 @@
+/* Testovací styl, který změní pozadí a písmo */
+body {
+    background: linear-gradient(135deg, #f6f0ff 0%, #dfe7ff 40%, #ffe6f2 100%);
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    color: #333;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 30px;
+}
+
+header {
+    background: rgba(51, 34, 102, 0.9);
+    color: #fff;
+    padding: 30px 20px;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.4rem;
+}
+
+nav {
+    margin-top: 20px;
+}
+
+nav ul {
+    background: rgba(255, 255, 255, 0.12);
+    padding: 12px 16px;
+    list-style: none;
+    border-radius: 12px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+nav ul li {
+    display: inline;
+}
+
+nav ul li a {
+    color: #1b0b0b;
+    text-decoration: none;
+    font-weight: 600;
+    padding: 10px 14px;
+    border-radius: 10px;
+    transition: background 0.25s ease, color 0.25s ease;
+}
+
+nav ul li a:hover {
+    background: rgba(255, 255, 255, 0.22);
+    color: #ffe0b3;
+}
+
+section {
+    background: rgba(255, 255, 255, 0.85);
+    margin: 24px 0;
+    padding: 24px;
+    border-radius: 18px;
+    box-shadow: 0 15px 40px rgba(50, 50, 93, 0.08);
+}
+
+section h2 {
+    color: #45316e;
+    margin-top: 0;
+}
+
+.card {
+    background: #f8f2ff;
+    border: 1px solid #e3d9ff;
+    border-radius: 16px;
+    padding: 20px;
+    margin-bottom: 18px;
+}
+
+.card:nth-child(odd) {
+    background: #fff6f8;
+    border-color: #ffdbec;
+}
+
+button,
+input[type="submit"] {
+    background: linear-gradient(135deg, #7f5af0, #d16ba5);
+    border: none;
+    color: rgb(4, 0, 0);
+    padding: 12px 24px;
+    border-radius: 999px;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+button:hover,
+input[type="submit"]:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 24px rgba(127, 90, 240, 0.3);
+}
+
+footer {
+    text-align: center;
+    padding: 16px;
+    color: #4a3d6c;
+    font-size: 0.95rem;
+}
